@@ -1,0 +1,18 @@
+[
+  {
+    "repository": "vendor_xiaomi_flame",
+    "target_path": "vendor/xiaomi/flame",
+    "remote": "evo-devices"
+  },
+  {
+    "repository": "device_xiaomi_flame-kernel",
+    "target_path": "device/xiaomi/flame-kernel",
+    "remote": "evo-devices"
+  },
+  {
+    "repository": "LineageOS/android_hardware_xiaomi",
+    "target_path": "hardware/xiaomi",
+    "remote": "github-non-los",
+    "branch": "lineage-24.0"
+  }
+]
