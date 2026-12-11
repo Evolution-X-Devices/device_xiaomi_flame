@@ -16,4 +16,11 @@
         <item>Saturated</item>
         <item>Adaptive</item>
     </string-array>
+
+    <integer-array name="config_color_mode_options_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+    </integer-array>
 </resources>
