@@ -22,7 +22,7 @@
   },
   {
     "repository": "flame4blame/proprietary_vendor_xiaomi_sm4450-common",
-    "target_path": "android/vendor/xiaomi/sm4450-common",
+    "target_path": "proprietary/vendor/xiaomi/sm4450-common",
     "remote": "github-non-los"
   }
 ]
