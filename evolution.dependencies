@@ -16,15 +16,13 @@
     "branch": "lineage-24.0"
   },
   {
-    "repository": "android_device_xiaomi_sm4450-common",
-    "target_path": "device/xiaomi/sm4450-common",
-    "remote": "github",
-    "branch": "lineage-24.0"
+    "repository": "flame4blame/android_device_xiaomi_sm4450-common",
+    "target_path": "android/device/xiaomi/sm4450-common",
+    "remote": "github-non-los"
   },
   {
-    "repository": "proprietary_vendor_xiaomi_sm4450-common",
-    "target_path": "vendor/xiaomi/sm4450-common",
-    "remote": "github",
-    "branch": "lineage-24.0"
+    "repository": "flame4blame/proprietary_vendor_xiaomi_sm4450-common",
+    "target_path": "android/vendor/xiaomi/sm4450-common",
+    "remote": "github-non-los"
   }
 ]
