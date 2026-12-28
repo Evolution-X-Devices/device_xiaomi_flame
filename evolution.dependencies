@@ -21,7 +21,7 @@
     "remote": "github-non-los"
   },
   {
-    "repository": "flame4blame/proprietary_vendor_xiaomi_sm4450-common",
+    "repository": "Luffy-os/proprietary_vendor_xiaomi_sm4450-common",
     "target_path": "vendor/xiaomi/sm4450-common",
     "remote": "github-non-los"
   }
